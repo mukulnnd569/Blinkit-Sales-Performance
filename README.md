@@ -61,6 +61,7 @@ The report references several business measures, including:
 - Quadrant Charts
 - Interactive Tables
 
+<img width="999" height="533" alt="Screenshot of Dashboard" src="https://github.com/user-attachments/assets/2d8fb52f-5e93-427e-ad32-8787f830406e" />
 4. Features & Dashboard Highlights
 
 The Power BI dashboard consists of five dedicated analytical pages, each providing insights into a specific business function.
@@ -164,3 +165,5 @@ By bringing together sales, customer, product, and delivery data, the dashboard 
 
 
 Overall, the project demonstrates the application of Power BI for converting business data into actionable insights and creating a unified view of business performance.
+
+https://github.com/mukulnnd569/Blinkit-Sales-Performance/blob/main/Screenshot%20of%20Dashboard.png
